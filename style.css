@@ -1,0 +1,59 @@
+/* *{
+    background-color: rgb(188, 221, 255);
+} */
+.headline{
+    font-size: 39px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+
+}
+
+body{
+    background: rgb(140, 230, 255);
+  
+}
+
+
+
+
+
+
+.product_cart{
+    background: rgb(252, 253, 255);
+    width: 250px;
+    border: 1px solid black;
+    padding: 3px;
+    margin:auto;
+   
+}
+
+.button{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  
+height: 30px;
+
+}
+
+
+
+.buy{
+    background-color: rgb(43, 255, 163);
+    color: #16de2a;
+    font-size: 50px;
+}
+
+.product_name{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+.product_price{
+    font-size: 18px;
+    color: #000;
+
+}
+

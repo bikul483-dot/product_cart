@@ -57,3 +57,7 @@ height: 30px;
 
 }
 
+.product_imag{
+   max-width: 250px;
+   min-width: 249px;
+}
